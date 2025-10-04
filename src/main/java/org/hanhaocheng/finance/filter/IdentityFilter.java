@@ -1,0 +1,24 @@
+package org.hanhaocheng.finance.filter;
+
+import jakarta.servlet.*;
+import jakarta.servlet.annotation.WebFilter;
+import jakarta.servlet.http.HttpServletRequest;
+
+import java.io.IOException;
+
+@WebFilter
+public class IdentityFilter implements Filter {
+
+    @Override
+    public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain) throws IOException, ServletException {
+        request.setCharacterEncoding("UTF-8");
+        request
+    }
+
+    @Override
+    public void destroy() {
+        Filter.super.destroy();
+    }
+
+    void
+}
